@@ -1,0 +1,292 @@
+section p {
+  color: rgb(255, 255, 255);
+  text-align: center;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+h1 {
+  color: aliceblue;
+}
+
+header {
+  width: 100%;
+  padding: 20px;
+  background-color: rgba(0, 0, 0, 0.5);
+  /* Fondo semi-transparente para el menú */
+  text-align: center;
+  position: fixed;
+  /* Mantiene el menú fijo en la parte superior */
+  top: 0;
+}
+
+.textomain {
+  background-color: rgba(0, 0, 0, 0.7);
+  /* Fondo semi-transparente para el texto */
+  padding: 40px;
+  border-radius: 10px;
+  /* Bordes redondeados */
+  text-align: center;
+  color: white;
+  max-width: 800px;
+}
+.faccionesAD {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  width: 90%;
+  margin: 0 auto;
+  gap: 40px;
+  
+}
+
+.faccionesAD > div {
+  width: 45%;
+  background-color: rgba(0, 0, 0, 0.6);
+  padding: 20px;
+  border-radius: 12px;
+  color: white;
+  
+}
+.faccionesAD p{
+   line-height: 1.6;
+  color: #f0f0f0;
+  text-shadow: 0 0 4px rgba(0, 0, 0, 0.8);
+
+}
+
+.autobot h2 {
+  color: #ff4c4c;
+  text-shadow: 0 0 10px #ff1a1a, 0 0 20px #ff0000;
+}
+.decepticon h2 {
+  color: #7a5cff;
+  text-shadow: 0 0 10px #5c33ff, 0 0 20px #3300ff;
+}
+
+.autobot {
+  text-align: left;
+}
+
+
+.decepticon {
+  text-align: right;
+  }
+
+.titulos {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 50px;
+  text-decoration: underline;
+}
+
+.TITULOMAIN {
+  font-size: 3em;
+  margin-bottom: 0px;
+  text-decoration: underline;
+  text-align: right;
+}
+.titfac{
+ color: #ffffff;
+  font-size: 2.5em;
+  text-align: center;
+  margin-top: -40px;
+  text-shadow: 0 0 10px #322255, 0 0 20px #ff0000; /* brillo azul */
+  letter-spacing: 2px;
+}
+
+body {
+  background-image: url("assets/BRUTICUS.png");
+  background-size: cover;
+  /* Para que se ajuste a toda la pantalla */
+  background-repeat: no-repeat;
+  /* Evita que se repita */
+  background-attachment: fixed;
+  /* Hace que quede fijo al scrollear */
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  /* Asegura que ocupe toda la pantalla */
+  margin: 0;
+}
+
+.navegacion {
+  text-decoration: none;
+  margin: 0 15px;
+  display: flex;
+  justify-content: center;
+    padding: 10px 0;
+    background-color: rgba(0, 0, 0, 0.7);
+    margin: 0 15px;
+}
+
+section h2 {
+
+  color: rgb(248, 240, 5);
+}
+
+.link {
+  text-decoration: none;
+  color: rgb(250, 0, 0);
+    padding: 0 25px; 
+    font-size: 1.1em;
+    font-weight: bold; 
+    text-shadow: 1px 1px 3px black;
+  
+}
+
+.texto {
+  color: rgb(254, 254, 254);
+  text-align: center;
+  font-family: fantasy;
+}
+
+.cuerpo {
+  background-image: url("../assets/BRUTICUS.png");
+  background-size: cover;
+  /* Para que se ajuste a toda la pantalla */
+  background-repeat: no-repeat;
+  /* Evita que se repita */
+  background-attachment: fixed;
+  /* Hace que quede fijo al scrollear */
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  /* Asegura que ocupe toda la pantalla */
+  margin: 0;
+}
+
+.cuerpo1 {
+  background-image: url("../assets/OPTIMUS.jpg");
+  background-size: cover;
+  /* Para que se ajuste a toda la pantalla */
+  background-repeat: no-repeat;
+  /* Evita que se repita */
+  background-attachment: fixed;
+  /* Hace que quede fijo al scrollear */
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  /* Asegura que ocupe toda la pantalla */
+  margin: 0;
+
+}
+
+.cuerpo2 {
+  background-image: url("../assets/soundwave.jpg");
+  background-size: 40cm;
+  /* Para que se ajuste a toda la pantalla */
+  ;
+  background-repeat: no-repeat;
+  /* Evita que se repita */
+  /* Hace que quede fijo al scrollear */
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  /* Asegura que ocupe toda la pantalla */
+  margin: 0;
+
+}
+
+.cuerpo3 {
+  background-image: url("../assets/decepticons.png");
+  background-size: cover;
+  /* Para que se ajuste a toda la pantalla */
+  background-repeat: no-repeat;
+  /* Evita que se repita */
+  background-attachment: fixed;
+  /* Hace que quede fijo al scrollear */
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  /* Asegura que ocupe toda la pantalla */
+  margin: 0;
+
+}
+.cuerpo4{
+  background-image: url("../assets/facciones2.jpg");
+  background-size: cover;
+  /* Para que se ajuste a toda la pantalla */
+  background-repeat: no-repeat;
+  /* Evita que se repita */
+  background-attachment: fixed;
+  /* Hace que quede fijo al scrollear */
+  background-position: center;
+
+  display: flex;
+  
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  /* Asegura que ocupe toda la pantalla */
+  margin: 0;
+
+
+}
+
+.tipografia {
+  color: rgb(255, 255, 255);
+
+}
+
+.comicon ul {
+  list-style: none;
+  /* Quita los puntos de la lista */
+  padding: 0;
+  margin: 0;
+  display: flex;
+  /* Convierte la lista en un contenedor flex */
+  flex-wrap: wrap;
+  /* Permite que los elementos salten de línea */
+  justify-content: center;
+  /* Centra los elementos horizontalmente */
+  gap: 20px;
+  /* Espacio entre los elementos de la galería */
+}
+
+.comicon li {
+  text-align: center;
+  /* Centra el texto y las imágenes dentro de cada li */
+  width: 200px;
+  /* Define un ancho fijo para cada elemento de la lista */
+}
+
+.comic {
+  max-width: 100%;
+  /* La imagen no será más ancha que su contenedor (el li) */
+  height: auto;
+  /* Mantiene la proporción de la imagen */
+  display: block;
+  /* Elimina el espacio extra debajo de las imágenes */
+  margin: 0 auto 10px auto;
+  /* Centra la imagen y le da un margen inferior */
+  border: 1px solid #ccc;
+  /* Un pequeño borde para definir cada imagen */
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+  /* Una sombra sutil */
+}
+
+footer {
+  padding: 40px 0;
+  /* Aumenta el relleno para hacer el footer más alto */
+  text-align: center;
+  /* Estilo del texto del footer */
+  font-size: 1.2em;
+  /* Aumenta el tamaño de la fuente */
+  color: white;
+  /* Color del texto */
+}
