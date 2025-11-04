@@ -74,7 +74,7 @@ header {
 
 .titulos {
   text-align: center;
-  margin-bottom: 20px;
+  margin-bottom: -15px;
   font-size: 50px;
   text-decoration: underline;
 }
@@ -121,7 +121,30 @@ body {
     background-color: rgba(0, 0, 0, 0.7);
     margin: 0 15px;
 }
+.navbar {
+  border-bottom: 2px solid #b60cff; /* Agregar una línea de separación */
+}
 
+.navbar-brand {
+  font-family: 'Arial', sans-serif;
+  font-size: 1.5rem;
+}
+
+.nav-link {
+  color: #f0f0f0 !important; /* Color de texto claro */
+  font-size: 1rem;
+  padding: 10px 15px;
+}
+
+.nav-link:hover {
+  color: #ffcc00 !important; /* Cambio de color al pasar el ratón */
+}
+
+@media (max-width: 768px) {
+  .navbar-nav {
+    text-align: center;
+  }
+}
 section h2 {
 
   color: rgb(248, 240, 5);
@@ -202,21 +225,122 @@ section h2 {
 .cuerpo3 {
   background-image: url("../assets/decepticons.png");
   background-size: cover;
-  /* Para que se ajuste a toda la pantalla */
   background-repeat: no-repeat;
-  /* Evita que se repita */
   background-attachment: fixed;
-  /* Hace que quede fijo al scrollear */
-
+  background-position: center;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   min-height: 100vh;
-  /* Asegura que ocupe toda la pantalla */
-  margin: 0;
 
 }
+/* aca va todo la seccion de contacto con el boton */
+.contacto-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 50px;
+  padding: 60px;
+  flex-wrap: wrap;
+  max-width: 1000px;
+  width: 100%;
+}
+
+.info-contacto,
+.formulario {
+  flex: 1 1 350px;
+  background: rgba(0, 0, 0, 0.65); 
+  border-radius: 15px;
+  padding: 30px;
+ color: #f5f5f5;
+  backdrop-filter: blur(10px); 
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+}
+
+.info-contacto h2 {
+  color: #ff3131; 
+  margin-bottom: 20px;
+  font-size: 28px;
+  letter-spacing: 1px;
+  text-align: center;
+  text-shadow: 0 0 10px rgba(255, 49, 49, 0.6);
+}
+
+.info-contacto p,
+.info-contacto em,
+.info-contacto strong {
+  display: block;
+  margin-bottom: 10px;
+  text-align: center;
+  font-size: 16px;
+}
+
+/*  Formulario  */
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin-top: 15px;
+  font-weight: 600;
+  color: #ff3131;
+}
+
+input,
+textarea {
+  margin-top: 5px;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  font-size: 15px;
+  outline: none;
+  transition: 0.3s;
+}
+
+input:focus,
+textarea:focus {
+  background-color: rgba(255, 255, 255, 0.2);
+  box-shadow: 0 0 10px #ff3131;
+}
+
+textarea {
+  resize: none;
+  height: 100px;
+}
+
+button {
+  margin-top: 25px;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background-color: #ff3131;
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #ff5050;
+  transform: scale(1.05);
+}
+
+footer {
+  color: #f6f4f4;
+  text-align: center;
+  margin-top: 40px;
+  padding: 15px 0;
+  background: rgba(0, 0, 0, 0.7);
+  border-top: 1px solid #444;
+  width: 100%;
+}
+
+
+
 .cuerpo4{
   background-image: url("../assets/facciones2.jpg");
   background-size: cover;
@@ -260,33 +384,17 @@ section h2 {
 
 .comicon li {
   text-align: center;
-  /* Centra el texto y las imágenes dentro de cada li */
   width: 200px;
-  /* Define un ancho fijo para cada elemento de la lista */
+ 
 }
 
 .comic {
   max-width: 100%;
-  /* La imagen no será más ancha que su contenedor (el li) */
   height: auto;
-  /* Mantiene la proporción de la imagen */
   display: block;
-  /* Elimina el espacio extra debajo de las imágenes */
   margin: 0 auto 10px auto;
-  /* Centra la imagen y le da un margen inferior */
   border: 1px solid #ccc;
-  /* Un pequeño borde para definir cada imagen */
   box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
   /* Una sombra sutil */
 }
 
-footer {
-  padding: 40px 0;
-  /* Aumenta el relleno para hacer el footer más alto */
-  text-align: center;
-  /* Estilo del texto del footer */
-  font-size: 1.2em;
-  /* Aumenta el tamaño de la fuente */
-  color: white;
-  /* Color del texto */
-}
